@@ -1,0 +1,321 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1756657961099
+  modified: 1756657961099
+  description: ""
+collection:
+  - name: Programacion-Reactive
+    meta:
+      id: fld_afd0f2daa8314030923456256883177c
+      created: 1756659518867
+      modified: 1756659518867
+      sortKey: -1756659518867
+      description: ""
+    children:
+      - name: probando-reactividad
+        meta:
+          id: fld_e8c7e871ddee4a828f4a67b6ec0a02d2
+          created: 1756660293329
+          modified: 1756660309841
+          sortKey: -1756660293530
+          description: ""
+      - name: Reactive-blocking
+        meta:
+          id: fld_2962eb17dc7c4983aca8d1311b5d1770
+          created: 1756667780109
+          modified: 1756667780109
+          sortKey: -1756667780109
+          description: ""
+      - name: Reactive-Store-1
+        meta:
+          id: fld_d22e52e3d0b14545912120a866a5934b
+          created: 1756944009397
+          modified: 1756949500105
+          sortKey: -1756944009397
+          description: ""
+      - name: Reactive-store
+        meta:
+          id: fld_ea22e9f1e8994453b815fc60afb1c75f
+          created: 1756949519807
+          modified: 1756949519807
+          sortKey: -1756949519807
+          description: ""
+        children:
+          - name: Product
+            meta:
+              id: fld_e069ccb11cbc484da720215ae40e0979
+              created: 1757002982628
+              modified: 1757002982628
+              sortKey: -1757002982628
+              description: ""
+            children:
+              - url: http://localhost:8081/api/products
+                name: Todos productos
+                meta:
+                  id: req_203961f9ffbe447e8353f315cbdd5fff
+                  created: 1756949538464
+                  modified: 1757083075720
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1757002992825
+                method: GET
+                headers:
+                  - name: User-Agent
+                    value: insomnia/11.5.0
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+              - url: http://localhost:8081/api/products
+                name: Crea Productos
+                meta:
+                  id: req_1ae918c43b5f4748a7379596b02f2ef7
+                  created: 1756949910227
+                  modified: 1757079974485
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1757002992725
+                method: POST
+                body:
+                  mimeType: application/json
+                  text: |-
+                    {
+                       "name": "TV Lg",
+                       "price": 1300.00,
+                       "stock": 80
+                    }
+                headers:
+                  - name: Content-Type
+                    value: application/json
+                  - name: User-Agent
+                    value: insomnia/11.5.0
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+              - url: http://localhost:8081/api/products/1
+                name: Unidad-Producto
+                meta:
+                  id: req_75c3ebe2808b4773a1a00ab5814e9c3c
+                  created: 1756950334707
+                  modified: 1757081595417
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1757002992625
+                method: GET
+                headers:
+                  - name: User-Agent
+                    value: insomnia/11.5.0
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+              - url: http://localhost:8081/api/products/1
+                name: Actualiza-Producto
+                meta:
+                  id: req_c6ec379f04fb451b9b70e08da01060b3
+                  created: 1756950390228
+                  modified: 1757095122489
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1757002992525
+                method: PUT
+                body:
+                  mimeType: application/json
+                  text: |-
+                    {
+                       "name": "Laptop Gaming",
+                       "price": 1500.00,
+                       "stock": 10
+                    }
+                headers:
+                  - name: Content-Type
+                    value: application/json
+                  - name: User-Agent
+                    value: insomnia/11.5.0
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+              - url: http://localhost:8081/api/products/12
+                name: Elimina-Producto
+                meta:
+                  id: req_9afbcf85e3fb48719b2dfd8e6be40f27
+                  created: 1756950494798
+                  modified: 1757082492043
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1757002992425
+                method: DELETE
+                headers:
+                  - name: User-Agent
+                    value: insomnia/11.5.0
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+              - url: http://localhost:8081/api/products/available
+                name: Stock-Productos
+                meta:
+                  id: req_28acf3c5fa4c41ceb6d02943c4fd37bf
+                  created: 1756950627568
+                  modified: 1757082838625
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1757002992275
+                method: GET
+                headers:
+                  - name: User-Agent
+                    value: insomnia/11.5.0
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+              - url: http://localhost:8081/api/products/1/stock?quantity=2
+                name: Actualiza-Stock
+                meta:
+                  id: req_d596220ec9e64a6a8f0e5af70f832b29
+                  created: 1756950731176
+                  modified: 1757083234400
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1757002992225
+                method: PATCH
+                headers:
+                  - name: User-Agent
+                    value: insomnia/11.5.0
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+          - name: Orders
+            meta:
+              id: fld_8d4a24a22dcc40e5b1571fd67b9bc859
+              created: 1757003052816
+              modified: 1757003052816
+              sortKey: -1757003052816
+              description: ""
+            children:
+              - url: http://localhost:8081/api/orders
+                name: All-orders
+                meta:
+                  id: req_a89b725bbd1e4d5db27d3ae799e535ee
+                  created: 1757003059036
+                  modified: 1757086604661
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1757003059036
+                method: GET
+                headers:
+                  - name: User-Agent
+                    value: insomnia/11.5.0
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+              - url: http://localhost:8081/api/orders/1
+                name: One-order
+                meta:
+                  id: req_77b3dd7624a346c0b934705f6383164d
+                  created: 1757003223055
+                  modified: 1757086921649
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1757003223055
+                method: GET
+                headers:
+                  - name: User-Agent
+                    value: insomnia/11.5.0
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+              - url: http://localhost:8081/api/orders/confirm
+                name: Confirm-Order
+                meta:
+                  id: req_f126cb435ee5486b98548f3d097125d6
+                  created: 1757003264766
+                  modified: 1757097950398
+                  isPrivate: false
+                  description: ""
+                  sortKey: -1757003264766
+                method: POST
+                body:
+                  mimeType: application/json
+                  text: |
+                    {
+                    	"items": [
+                    		{
+                    			"productId": 1,
+                    			"quantity": 2
+                    		},
+                    		{
+                    			"productId": 2,
+                    			"quantity": 1
+                    		}
+                    	]
+                    }
+                headers:
+                  - name: Content-Type
+                    value: application/json
+                  - name: User-Agent
+                    value: insomnia/11.5.0
+                settings:
+                  renderRequestBody: true
+                  encodeUrl: true
+                  followRedirects: global
+                  cookies:
+                    send: true
+                    store: true
+                  rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756658036565
+    modified: 1756658036565
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756658036562
+    modified: 1756658036562
+    isPrivate: false
